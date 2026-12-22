@@ -1,0 +1,29 @@
+# Build outputs & published binaries (upload binaries to GitHub Releases instead)
+bin/
+obj/
+publish/
+publish-standalone/
+release-assets/
+TestResults/
+*.nupkg
+*.snupkg
+
+# Visual Studio & Editor files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Runtime logs & temp files
+*.log
+*.tmp
+active_session_snapshot.json
+*.corrupt.*
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
