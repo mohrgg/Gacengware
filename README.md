@@ -9,24 +9,32 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/mohrgg/Gacengware/releases/download/v0.1.0-beta/Gacengware-v0.1.0-beta-standalone-win-x64.exe">
+    <img src="https://img.shields.io/badge/Download_Gacengware.exe-v0.1.0--beta_(Win_10_%2F_11)-2EA043?style=for-the-badge&logo=windows" alt="Download Gacengware.exe" />
+  </a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/release-v0.1.0--beta-F59E0B?style=flat-square" alt="v0.1.0-beta" />
   <img src="https://img.shields.io/badge/os-Windows%2010%20%2F%2011-0078D4?style=flat-square" alt="Windows 10 / 11" />
   <img src="https://img.shields.io/badge/dotnet-10-512BD4?style=flat-square" alt=".NET 10" />
   <img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="MIT" />
 </p>
 
-> Masih tahap **beta (`v0.1.0-beta`)**. Kalau ketemu bug atau ada saran, langsung buka [Issues](../../issues).
+> Masih tahap **beta (`v0.1.0-beta`)**. Kalau ketemu bug atau ada saran, buka [Issues](../../issues).
 
 ## Download
 
-Ambil file rilis terbaru di halaman **[Releases](../../releases)**:
+| Versi | File Download | Keterangan |
+| :--- | :--- | :--- |
+| **Standalone (`.exe`)** *(Disarankan)* | [**Download Gacengware-v0.1.0-beta-standalone-win-x64.exe**](https://github.com/mohrgg/Gacengware/releases/download/v0.1.0-beta/Gacengware-v0.1.0-beta-standalone-win-x64.exe) | 1 file `.exe` (~165 MB), langsung jalan tanpa install .NET |
+| **Lightweight (`.zip`)** | [**Download Gacengware-v0.1.0-beta-lightweight-win-x64.zip**](https://github.com/mohrgg/Gacengware/releases/download/v0.1.0-beta/Gacengware-v0.1.0-beta-lightweight-win-x64.zip) | Ukuran kecil (~0.8 MB), butuh [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) |
 
-- **`Gacengware-v0.1.0-beta-standalone-win-x64.exe`** (disarankan): langsung jalan tanpa perlu install .NET.
-- **`Gacengware-v0.1.0-beta-lightweight-win-x64.zip`** (~0.8 MB): butuh [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0).
+Halaman rilis lengkap: [GitHub Releases](https://github.com/mohrgg/Gacengware/releases/tag/v0.1.0-beta).
 
 ## Cara Pakai
 
-1. Jalankan `Gacengware.exe`. Kalau muncul SmartScreen, klik **More info -> Run anyway**.
+1. Download lalu jalankan file `.exe` di atas. Kalau muncul SmartScreen, klik **More info -> Run anyway**.
 2. Ikon akan muncul di System Tray (pojok kanan bawah). Klik kiri untuk buka menu, atau tekan `Ctrl+Alt+G` untuk toggle Game Mode.
 3. Buka **Settings** untuk atur monitor vibrance, audio device, hotkey, atau daftar game manual.
 
@@ -54,9 +62,7 @@ Butuh Windows 10 (1809+) / Windows 11 x64 dan [.NET 10 SDK](https://dotnet.micro
 ```powershell
 git clone https://github.com/mohrgg/Gacengware.git
 cd Gacengware
-
 dotnet build Gacengware.sln -c Release
-dotnet test Gacengware.sln -c Release --no-build
 ```
 
 Publish portable:

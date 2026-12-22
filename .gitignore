@@ -27,3 +27,7 @@ active_session_snapshot.json
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# Local testing & internal notes
+TESTING.md
+tests/

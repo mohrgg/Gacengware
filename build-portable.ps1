@@ -5,15 +5,15 @@ param(
 
 $ErrorActionPreference = "Stop"
 $dotnet = if (Get-Command dotnet -ErrorAction SilentlyContinue) { "dotnet" } else { "$env:ProgramFiles\dotnet\dotnet.exe" }
-$proj = "E:\Gacengware\src\Gacengware\Gacengware.csproj"
+$proj = Join-Path $PSScriptRoot "src\Gacengware\Gacengware.csproj"
 
 if ($Mode -eq "Lightweight") {
-    $outDir = "E:\Gacengware\publish"
+    $outDir = Join-Path $PSScriptRoot "publish"
     Write-Host "Publishing Lightweight (requires .NET 10 Desktop Runtime) -> $outDir" -ForegroundColor Cyan
     & $dotnet publish $proj -c Release -r win-x64 --self-contained false -o $outDir
 }
 else {
-    $outDir = "E:\Gacengware\publish-standalone"
+    $outDir = Join-Path $PSScriptRoot "publish-standalone"
     Write-Host "Publishing Standalone Single-File (zero dependencies, Win10/Win11) -> $outDir" -ForegroundColor Cyan
     & $dotnet publish $proj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o $outDir
 }
